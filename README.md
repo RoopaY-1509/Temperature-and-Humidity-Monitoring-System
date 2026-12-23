@@ -47,3 +47,21 @@ Future Improvements
 Author
 
 RoopaY-1509
+
+
+## Project Gallery
+
+### 1. Complete Circuit Setup
+![Circuit Setup](<./circuit setup.jpg.jpeg>)
+
+### 2. Arduino Connections
+![Arduino Connections](<./Aurdino connections.jpg.jpeg>)
+
+### 3. High-Temperature Alert
+![Red LED Alert](<./high temperature alert.jpg.jpeg>)
+
+### 4. Normal-Temperature Indication
+![Green LED Indication](<./normal temperature.jpg.jpeg>)
+
+### 5. Serial Monitor Output
+![Serial Monitor](<./serial monitor.jpg.jpeg>)
